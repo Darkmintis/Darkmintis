@@ -16,14 +16,12 @@
 - **Rapid Prototyping** → Turn ideas into working apps fast.
 - **Product Mindset** → Focus on usability, performance, and simplicity.
 
-## Featured Project
+## Featured Projects
 
-### Blink
-A Flutter-based image sharing app powered by Cloudflare, designed for fast and simple sharing.
-
-<a href="https://play.google.com/store/apps/details?id=com.darkmintis.blink">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="50"/>
-</a>
+| Project | Description | |
+|---------|-------------|-|
+| **Blink** | Anonymous file sharing with expiring links, built for fast and effortless sharing. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.blink"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="40"/></a> |
+| **TicTacToe: Infinity** | A modern take on the classic Tic Tac Toe with multiple game modes. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.tictactoe"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="40"/></a> |
 
 ---
 
