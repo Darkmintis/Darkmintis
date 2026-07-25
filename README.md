@@ -20,8 +20,8 @@
 
 | Project | Description | |
 |---------|-------------|-|
-| **Blink** | Anonymous file sharing with expiring links, built for fast and effortless sharing. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.blink"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="40"/></a> |
-| **TicTacToe: Infinity** | A modern take on the classic Tic Tac Toe with multiple game modes. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.tictactoe"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="40"/></a> |
+| **Blink** | Anonymous file sharing with expiring links, built for fast and effortless sharing. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.blink"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="50"/></a> |
+| **TicTacToe: Infinity** | A modern take on the classic Tic Tac Toe with multiple game modes. | <a href="https://play.google.com/store/apps/details?id=com.darkmintis.tictactoe"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" height="50"/></a> |
 
 ---
 
