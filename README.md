@@ -27,5 +27,5 @@
 ---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,nodejs,firebase,cloudflare,docker,linux,git,bash" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,blender,androidstudio,flutter,dart,kotlin,nodejs,astro,firebase,cloudflare,docker,linux,git" alt="Tech Stack" />
 </p>
